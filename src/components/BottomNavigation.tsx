@@ -29,17 +29,6 @@ export const BottomNavigation: React.FC<BottomNavigationProps> = ({
 
         <button
           type="button"
-          className={`doa-nav-item ${activeTab === 'map' ? 'active' : ''}`}
-          onClick={() => onSelectTab('map')}
-        >
-          <div className="doa-nav-icon-wrap">
-            <Icon name="map-pin" size={21} />
-          </div>
-          <span>Harita</span>
-        </button>
-
-        <button
-          type="button"
           className="doa-nav-camera-btn"
           onClick={onOpenVerify}
           aria-label="Atık ayrıştırmayı kamera ile doğrula"

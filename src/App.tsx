@@ -208,7 +208,9 @@ export const App: React.FC = () => {
         profile={wallet.profile}
         stars={wallet.stars}
         streak={wallet.streak}
+        activeTab={activeTab}
         onOpenProfile={() => setActiveTab('profile')}
+        onOpenMap={() => setActiveTab('map')}
       />
 
       {toastMessage && (
